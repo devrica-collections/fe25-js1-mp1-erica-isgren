@@ -1,0 +1,12 @@
+.listBoxStyle {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    border: solid black 10px;
+}
+
+.listStyle {
+    border: solid hsl(240, 71%, 80%) 10px;
+    width: 5%;
+    margin: 3rem;
+}
